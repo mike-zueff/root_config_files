@@ -27,3 +27,5 @@ bind 'set bell-style none'
 . /home/${_RC_PRINCIPAL_USER}/.config/rc_files/git_common.sh
 . /home/${_RC_PRINCIPAL_USER}/.config/rc_files/ssh.sh
 . /home/${_RC_PRINCIPAL_USER}/.config/rc_files/tor.sh
+
+alias customized_qt6ct="env QT_QPA_PLATFORMTHEME=qt6ct /usr/bin/qt6ct"
